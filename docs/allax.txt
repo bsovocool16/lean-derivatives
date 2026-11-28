@@ -1,0 +1,32 @@
+'Margin.Schedule.rates_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Margin.Schedule.rates_unique_off_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Margin.Schedule.floored_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Margin.Schedule.not_monotone' depends on axioms: [propext]
+'Margin.Threshold.seq_sum' depends on axioms: [propext, Quot.sound]
+'Margin.Threshold.release_matters' does not depend on any axioms
+'Margin.MTA.readings_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Margin.MSE.cftc_reads_three_days' depends on axioms: [propext]
+'Margin.MSE.growing_lag' depends on axioms: [propext]
+'Margin.CDM.cdmRate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Margin.CDM.cdm_postcondition_fails' does not depend on any axioms
+'Margin.CSA.residual_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Margin.CSA.full_needs_zero_im_mta' depends on axioms: [propext, Quot.sound]
+'Tax.Hedging.no_reverse_whipsaw' depends on axioms: [propext]
+'Tax.Hedging.item_id_irrelevant' depends on axioms: [propext]
+'Margin.Timing.late_us' does not depend on any axioms
+'Margin.Timing.late_joint' does not depend on any axioms
+'Margin.Timing.lny_gap' does not depend on any axioms
+'Margin.Timing.patched_gap_bounded' depends on axioms: [propext]
+'Margin.Exploits.no_good_convention' depends on axioms: [propext, Quot.sound]
+'Margin.Exploits.patched_drop_bounded' depends on axioms: [propext, Quot.sound]
+'Margin.Exploits.net_reading_unbounded' depends on axioms: [propext, Quot.sound]
+'Margin.Exploits.per_direction_caps' depends on axioms: [propext, Quot.sound]
+'Margin.Exploits.sma_unbounded' depends on axioms: [propext, Quot.sound]
+'Margin.Exploits.daily_resists' does not depend on any axioms
+'Tax.DE.cliff' depends on axioms: [propext, Quot.sound]
+'Tax.DE.ramp_lipschitz' depends on axioms: [propext, Quot.sound]
+'Tax.DE.split_evades' does not depend on any axioms
+'Tax.DE.net_ignores_accounts' depends on axioms: [propext]
+'Tax.DE.concentrates' does not depend on any axioms
+'Tax.DE.patched_sound' depends on axioms: [propext, Quot.sound]
+'Tax.DE.ordering_tie' does not depend on any axioms
