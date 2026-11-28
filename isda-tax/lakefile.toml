@@ -1,0 +1,10 @@
+name = "Derivatives"
+version = "0.1.0"
+defaultTargets = ["derivtax"]
+
+[[lean_lib]]
+name = "Derivatives"
+
+[[lean_exe]]
+name = "derivtax"
+root = "Main"
