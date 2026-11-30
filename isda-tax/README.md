@@ -11,6 +11,9 @@ A separate Lean package (Lean 4.36.0, no Mathlib) with two models:
     through dated events (see [COMPILER.md](COMPILER.md)).
   - `ISDAExplore.lean` models the text as a relation over the readings it leaves open, and proves
     the compiler sound and complete against it.
+  - `BankruptcyDay.lean` asks whether a payment due on the day a party files is still owed, under
+    2(a)(iii), the US Bankruptcy Code safe harbors and English law (see
+    [../docs/FINDINGS-BANKRUPTCY-DAY.md](../docs/FINDINGS-BANKRUPTCY-DAY.md)).
   - `ISDASpec.lean` is an independent specification. `ISDASpecSearch.lean` and
     `ISDASpecRegress.lean` compare the two and pin the disagreements that were found.
 - **US tax treatment of derivatives for one taxpayer-year.** `Engine.lean` and its modules cover
@@ -32,8 +35,8 @@ lake env lean Axioms.lean     # axioms behind every theorem in the package
 
 ## Results (Lean 4.36.0, Apple M-series, clean build)
 
-- `lake build`: 68 jobs, about 13 s wall clock.
-- 128 theorems. None uses `sorryAx` or any axiom of its own. 17 use no axioms. The rest use only
+- `lake build`: 71 jobs, about 13 s wall clock.
+- 139 theorems. None uses `sorryAx` or any axiom of its own. 17 use no axioms. The rest use only
   Lean's standard `propext`, `Quot.sound` and `Classical.choice`.
 - No `sorry`, `admit` or `native_decide` anywhere in the package.
 
