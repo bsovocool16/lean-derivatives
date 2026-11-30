@@ -5,6 +5,10 @@ The Lean in this folder models clauses of two ISDA documents:
 - the **2002 ISDA Master Agreement** (with Schedule), and
 - the **2002 Master Agreement Protocol** (published 2003).
 
+`IRS.lean` also cites the **2006 ISDA Definitions** (Sections 4.12, 4.16, 5.1, 6.1, 6.4 and 8.1).
+Those citations come from public descriptions of the booklet, which we have not checked against a
+licensed copy, so the table has no rows for it yet.
+
 ISDA owns that text, and none of it is in this repository: the models paraphrase and cite by section.
 So that anyone holding a licensed copy can check that the models were written against the same
 edition and wording, [`ISDA-HASHES.tsv`](ISDA-HASHES.tsv) gives one SHA-256 hash per modelled

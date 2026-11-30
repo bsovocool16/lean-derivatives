@@ -14,6 +14,10 @@ A separate Lean package (Lean 4.36.0, no Mathlib) with two models:
   - `BankruptcyDay.lean` asks whether a payment due on the day a party files is still owed, under
     2(a)(iii), the US Bankruptcy Code safe harbors and English law (see
     [../docs/FINDINGS-BANKRUPTCY-DAY.md](../docs/FINDINGS-BANKRUPTCY-DAY.md)).
+  - `IRS.lean` turns a plain interest-rate swap confirmation (2006 ISDA Definitions terms) into
+    dated cash flows, values them at mid plus the Determining Party's bid/offer, and feeds the
+    result to 6(e). It proves that termination at mid is value-neutral and isolates what the
+    Determining Party controls (see [../docs/FINDINGS-IRS.md](../docs/FINDINGS-IRS.md)).
   - `ISDASpec.lean` is an independent specification. `ISDASpecSearch.lean` and
     `ISDASpecRegress.lean` compare the two and pin the disagreements that were found.
 - **US tax treatment of derivatives for one taxpayer-year.** `Engine.lean` and its modules cover
@@ -35,8 +39,8 @@ lake env lean Axioms.lean     # axioms behind every theorem in the package
 
 ## Results (Lean 4.36.0, Apple M-series, clean build)
 
-- `lake build`: 71 jobs, about 13 s wall clock.
-- 139 theorems. None uses `sorryAx` or any axiom of its own. 17 use no axioms. The rest use only
+- `lake build`: 74 jobs, about 13 s wall clock.
+- 178 theorems. None uses `sorryAx` or any axiom of its own. 18 use no axioms. The rest use only
   Lean's standard `propext`, `Quot.sound` and `Classical.choice`.
 - No `sorry`, `admit` or `native_decide` anywhere in the package.
 

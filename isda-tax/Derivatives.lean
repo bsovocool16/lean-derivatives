@@ -19,3 +19,4 @@ import Derivatives.ISDASpec
 import Derivatives.ISDASpecSearch
 import Derivatives.ISDASpecRegress
 import Derivatives.BankruptcyDay
+import Derivatives.IRS
